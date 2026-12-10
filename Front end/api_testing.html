@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styling.css">
+    <title>Jack's webpage</title>
+</head>
+<body>
+    <nav>
+        <ul class="navbar">
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="JacksonAlexanderResumeFinal.pdf" target="_blank">Resume</a></li>
+            <li><a href="https://www.linkedin.com/in/jalexander2003/" target="_blank">Linkedin</a></li>
+            <li><a href="">About Me</a></li>
+            <li><a href="api_testing.html">API testing</a></li>
+
+        </ul>
+    </nav>
+
+    <p>test</p>
+
+    <button onclick="getData()"> get api data </button>
+
+    <script>
+async function getData() {
+    const url = "https://api.deadlock-api.com/v1/players/hero-stats?account_ids=76561198800417210&game_mode=normal";
+            try {
+                const response = await fetch(url);
+
+                // fetch() only rejects on network failures, so check response.ok manually
+                if (!response.ok) {
+                    throw new Error(`HTTP error! Status: ${response.status}`);
+                }
+
+                const data = await response.json(); // Parse the response body as JSON
+                console.log(data);
+            } catch (error) {
+                console.error("Failed to fetch data:", error);
+            }
+        }
+
+    </script>
+</body>
+
+</html>

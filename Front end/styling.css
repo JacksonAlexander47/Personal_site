@@ -1,22 +1,19 @@
-header {
-    background-color: #818181;
-    display: flex;
-    flex-direction: row;
-    gap: 5px;
-}
+ .navbar{
+     display: flex;
+     list-style-type: none;
+     background-color: grey;
+     padding: 0px; /*allocates space inside the element*/
+     margin: 0px; /*allocates space outside the element*/
 
-footer {
-    background-color: #818181;
-}
+ }
 
-body {
-    background-color: #008080;
-}
+ .navbar li{
+     margin: 10px;
+ }
 
-.window{
-    background-color: #c3c3c3;
-}
-
-.button{
-    border: 2px solid black;
-}
+ .prof_photo{
+     display: flex;
+     justify-content: center; /*positions content horizontally*/
+     align-items: center; /*positions items vertically*/
+     height: 40%;
+ }
