@@ -1,9 +1,17 @@
  .navbar{
      display: flex;
      list-style-type: none;
-     background-color: grey;
+     background-color: dimgray;
      padding: 0px; /*allocates space inside the element*/
      margin: 0px; /*allocates space outside the element*/
+     border-style: outset;
+     border-width: medium;
+     border-color: black;
+
+
+ }
+ .navbar a{
+     color: yellowgreen;
 
  }
 
@@ -11,9 +19,53 @@
      margin: 10px;
  }
 
- .prof_photo{
-     display: flex;
-     justify-content: center; /*positions content horizontally*/
-     align-items: center; /*positions items vertically*/
-     height: 40%;
- }
+#img_div {
+    display: flex;
+    justify-content: center;
+}
+
+#image {
+    width: 25%;
+    height: 25%;
+    justify-content: center;
+    border-style: outset;
+    border-width: medium;
+    border-color: black;
+}
+
+#body {
+    background-color: grey;
+}
+
+.intro {
+    display: flex;
+    justify-content: center;
+    width: 35%;
+    background-color: dimgray;
+    border-style: outset;
+    border-width: medium;
+    border-color: black;
+}
+
+
+/* font does not seem to be applying correctly*/
+.text_content{
+    font-family: 'Courier New', monospace;
+    color: yellowgreen;
+
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /*positions content horizontally*/
+    align-items: center; /*positions items vertically*/
+    background-color: grey;
+}
+
+
+/* yellowgreen */
+/*  dimgrey  //lighter */
+/*  grey    //lighter */
+
+
